@@ -1,0 +1,10 @@
+{
+  "description": "Science fiction",
+  "favorite_books": "Dune",
+  "avoid": "Policier",
+  "intensity_action": 5,
+  "intensity_romance": 3,
+  "intensity_learning": 3,
+  "complexity": 5,
+  "timestamp": "2025-12-10T12:08:44.319021"
+}
